@@ -1,0 +1,11 @@
+{
+  "name": "svgl-skill",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate": "bun run generate.ts"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  }
+}

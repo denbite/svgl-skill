@@ -1,0 +1,14 @@
+{
+  "name": "svgl-skill",
+  "description": "Brand logo SVG finder — use real SVGs from svgl.app instead of generating them",
+  "version": "1.0.0",
+  "author": {
+    "name": "denbite"
+  },
+  "skills": [
+    {
+      "name": "svgl-skill",
+      "file": "SKILL.md"
+    }
+  ]
+}
