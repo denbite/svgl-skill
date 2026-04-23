@@ -40,7 +40,7 @@ AI agents hallucinate SVG images when asked to create UIs. This skill gives any 
 ## Installation
 
 ```bash
-npx skills add github:denbite/svgl-skill --skill find-svgl-logo
+npx skills add github:denbite/svgl-skill --skill svgl-skill
 ```
 
 ## How it stays fresh
